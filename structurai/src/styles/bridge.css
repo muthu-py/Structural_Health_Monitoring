@@ -1,0 +1,13 @@
+.bridge-container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--bg-base);
+}
+
+.bridge-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+    outline: none;
+}
